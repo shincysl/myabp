@@ -18,6 +18,7 @@ ncode.syosetu.com##.p-new-impression
 ncode.syosetu.com###nav-reaction
 bilibili.com##.recommended-swipe
 bilibili.com##.single-card.floor-card
+bilibili.com##.video-page-special-card-small
 play.dlsite.com##[aria-busy="true"]
 play.dlsite.com##span[aria-label="未視聴"]
 play.dlsite.com##img[class^="_backdrop_"]
